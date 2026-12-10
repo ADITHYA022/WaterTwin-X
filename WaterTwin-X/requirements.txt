@@ -1,0 +1,8 @@
+# The live demo (python start_demo.py) needs only numpy.
+numpy
+# Optional: the experiment scripts and the original model use these. If scikit-learn cannot be loaded
+# (e.g. blocked by a Windows Application Control policy), the demo falls back to gp_lite.py automatically.
+scipy
+scikit-learn
+reportlab
+matplotlib
