@@ -1,0 +1,15 @@
+{
+  "_comment": "Virtual sensor network. x east, y south, both 0..1 across the lake. Interval is in simulated minutes. noise = standard deviation per parameter. dropout_prob = chance a reading is missing. offline = [[from_min, to_min]] windows where the sensor is dead.",
+  "sensors": [
+    {"id": "S1-west-outfall", "x": 0.15, "y": 0.30, "parameters": ["do", "ph", "turbidity", "temp"], "interval_min": 5,  "active": true,
+     "noise": {"do": 0.15, "ph": 0.05, "turbidity": 1.0, "temp": 0.1}, "dropout_prob": 0.02, "offline": []},
+    {"id": "S2-centre",       "x": 0.50, "y": 0.50, "parameters": ["do", "ph", "turbidity", "temp"], "interval_min": 5,  "active": true,
+     "noise": {"do": 0.15, "ph": 0.05, "turbidity": 1.0, "temp": 0.1}, "dropout_prob": 0.02, "offline": []},
+    {"id": "S3-east-intake",  "x": 0.88, "y": 0.35, "parameters": ["do", "ph", "turbidity", "temp"], "interval_min": 5,  "active": true,
+     "noise": {"do": 0.15, "ph": 0.05, "turbidity": 1.0, "temp": 0.1}, "dropout_prob": 0.03, "offline": []},
+    {"id": "S4-north",        "x": 0.45, "y": 0.12, "parameters": ["do", "turbidity"],               "interval_min": 10, "active": true,
+     "noise": {"do": 0.20, "turbidity": 1.5}, "dropout_prob": 0.05, "offline": []},
+    {"id": "S5-south",        "x": 0.55, "y": 0.88, "parameters": ["do", "ph", "turbidity", "temp"], "interval_min": 5,  "active": true,
+     "noise": {"do": 0.15, "ph": 0.05, "turbidity": 1.0, "temp": 0.1}, "dropout_prob": 0.02, "offline": [[600, 780]]}
+  ]
+}
